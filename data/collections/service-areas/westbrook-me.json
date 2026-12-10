@@ -1,0 +1,293 @@
+{
+  "id": "14d1c776-041e-4d5f-8510-ebf1f6ecc206",
+  "title": "Westbrook, ME",
+  "slug": "westbrook-me",
+  "primaryKeyword": "veterinary clinic in westbrook",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book Your Westbrook Pet's Visit Today",
+      "buttonLink": "/contact?service=Veterinary%20Clinic%20in%20Westbrook",
+      "buttonText": "Book an Appointment",
+      "description": "Give your dog or cat the dependable, verified care they deserve. Schedule a wellness exam, dental cleaning, or urgent visit with Harbor & Pine Veterinary Clinic now."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Harbor & Pine Veterinary Clinic welcomes new dogs and cats from Westbrook and surrounding communities. Request an appointment through our contact page and we'll help transfer your pet's prior records.",
+        "question": "Do you accept new clients from Westbrook, ME?"
+      },
+      {
+        "answer": "Call the clinic right away. Our team triages urgent cases during business hours and will advise whether to come in immediately or monitor at home based on your pet's symptoms.",
+        "question": "What should I do if my pet needs urgent care?"
+      },
+      {
+        "answer": "Most healthy adult pets do well with an annual exam, while puppies, kittens, and seniors benefit from visits every six months to track growth, vaccination timing, and age-related changes.",
+        "question": "How often should my dog or cat have a wellness exam?"
+      },
+      {
+        "answer": "Timing depends on species, breed, and size. Many dogs and cats are candidates around five to six months of age, and your veterinarian will recommend the best window during a pre-surgical consultation.",
+        "question": "At what age should I spay or neuter my pet?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Veterinary%20Clinic%20in%20Westbrook",
+      "ctaText": "Book an Appointment",
+      "headline": "Veterinary Clinic in Westbrook",
+      "subheadline": "Compassionate small-animal care for Westbrook dogs and cats, from wellness exams to urgent visits. Same-week appointments with a team that treats your pet like family."
+    },
+    "slots": {
+      "internal_links": "Explore all of our locations on the /service-areas page, request a visit through /contact, or see nearby coverage in /service-areas/falmouth-me."
+    },
+    "excerpt": "Compassionate small-animal care for Westbrook dogs and cats, from wellness exams to urgent visits. Same-week appointments with a team that treats your pet like ",
+    "process": {
+      "steps": [
+        {
+          "title": "Request an Appointment",
+          "stepNumber": 1,
+          "description": "Book online through our contact page or call the clinic. Tell us your pet's species, age, and the reason for the visit so we can allot the right amount of time."
+        },
+        {
+          "title": "Complete the First Exam",
+          "stepNumber": 2,
+          "description": "Your veterinarian performs a comprehensive examination, reviews vaccination history, and discusses any concerns, from diet and behavior to lumps or limping."
+        },
+        {
+          "title": "Follow a Personalized Care Plan",
+          "stepNumber": 3,
+          "description": "Leave with a clear preventive schedule, any recommended diagnostics or treatments explained in plain language, and reminders that keep your pet on track."
+        }
+      ],
+      "headline": "How to Get Started with Harbor & Pine in Westbrook"
+    },
+    "features": [
+      {
+        "title": "Full-Service Small-Animal Care",
+        "description": "Wellness exams, vaccinations, dental cleanings, surgery, diagnostics, and urgent care for dogs and cats, all under one roof for Westbrook families."
+      },
+      {
+        "title": "In-House Diagnostics",
+        "description": "On-site bloodwork, digital imaging, and rapid testing deliver answers during your visit, so treatment starts sooner instead of days later."
+      },
+      {
+        "title": "Fear-Aware Handling",
+        "description": "Our team uses calm, low-stress handling techniques so anxious pets leave with a better experience than they expected."
+      }
+    ],
+    "overview": [
+      "Harbor & Pine Veterinary Clinic proudly serves pet families in Westbrook, ME with complete small-animal veterinary care. Our clinic supports dogs and cats at every life stage, offering wellness exams, vaccinations, dental cleanings, spay and neuter surgery, in-house diagnostics, and urgent care when unexpected symptoms appear.",
+      "Westbrook pet owners deserve a veterinary clinic in Westbrook that combines clinical rigor with genuine warmth. Our veterinarians build individualized care plans around each pet's age, breed, and lifestyle, so preventive care stays consistent and health concerns are caught early, before they become costly emergencies.",
+      "From puppy and kitten visits to senior wellness monitoring, our team delivers measurable outcomes: up-to-date vaccination records, cleaner dental health, and faster answers through on-site lab work and imaging. Scheduling is simple, with online booking, phone appointments, and clear guidance on when urgent care is warranted."
+    ],
+    "sections": [
+      {
+        "id": "local-care-context",
+        "stats": [
+          {
+            "label": "routine appointment availability",
+            "value": "Same-week"
+          },
+          {
+            "label": "service lines for dogs and cats",
+            "value": "6 core"
+          },
+          {
+            "label": "that knows your pet's full history",
+            "value": "1 team"
+          }
+        ],
+        "bullets": [
+          "Minutes matter in urgent care situations",
+          "Local knowledge of regional parasite and tick risks",
+          "Continuous records with one consistent care team",
+          "Convenient scheduling for busy Westbrook households"
+        ],
+        "eyebrow": "Local Care Context",
+        "heading": "Why Westbrook Pet Owners Choose a Local Veterinary Clinic",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Choosing a veterinary clinic in Westbrook means shorter drives, faster access during emergencies, and a care team that understands local conditions like tick season and regional parasite pressure. Proximity matters when a pet is limping, vomiting, or in distress, and minutes on the road can change outcomes.",
+          "Harbor & Pine Veterinary Clinic serves Westbrook as part of our greater Portland-area service footprint, alongside neighboring communities like Falmouth. Our location keeps routine visits convenient while ensuring urgent cases can be triaged quickly by a team already familiar with your pet's history."
+        ]
+      },
+      {
+        "id": "service-scope",
+        "table": {
+          "rows": [
+            [
+              "Wellness exam",
+              "All dogs and cats",
+              "Every 6-12 months"
+            ],
+            [
+              "Vaccinations",
+              "Puppies, kittens, adults",
+              "Per protocol schedule"
+            ],
+            [
+              "Dental cleaning",
+              "Pets 3+ years",
+              "Annually or as advised"
+            ],
+            [
+              "Spay / neuter",
+              "Young dogs and cats",
+              "Once, typically 5-6 months"
+            ],
+            [
+              "Urgent care",
+              "Sudden illness or injury",
+              "As needed, same-day triage"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Best For",
+            "Typical Frequency"
+          ]
+        },
+        "bullets": [
+          "Wellness exams and life-stage preventive plans",
+          "Core and lifestyle-based vaccinations",
+          "Dental cleanings with anesthetic monitoring",
+          "Spay and neuter surgery with pain control",
+          "In-house diagnostics and urgent care triage"
+        ],
+        "eyebrow": "Service Scope",
+        "heading": "Complete Veterinary Services Available to Westbrook Pets",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our Westbrook service area covers the full spectrum of small-animal care. Annual and semi-annual wellness exams establish baselines and catch changes early. Vaccination protocols follow current AAHA-aligned guidance, tailored to whether your pet is a trail dog, an indoor cat, or somewhere in between.",
+          "Beyond prevention, we perform professional dental cleanings under safe anesthesia, spay and neuter surgery with modern pain management, and in-house diagnostics including bloodwork, digital imaging, and rapid testing. When urgent concerns arise, our team triages quickly and stabilizes pets with clear communication at every step."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "annual exams recommended for seniors",
+            "value": "2x"
+          },
+          {
+            "label": "of dogs show dental disease by age 3",
+            "value": "80%"
+          },
+          {
+            "label": "detection means simpler, cheaper treatment",
+            "value": "Early"
+          }
+        ],
+        "bullets": [
+          "Early disease detection through routine screening",
+          "Reduced emergency visits with consistent prevention",
+          "Documented dental and weight trends over time",
+          "Clear vaccination records for travel and boarding"
+        ],
+        "eyebrow": "Measurable Outcomes",
+        "heading": "What Consistent Preventive Care Delivers for Your Pet",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Preventive veterinary care produces results you can track. Pets on regular wellness schedules see dental disease caught before tooth extraction becomes necessary, weight trends corrected before joint strain develops, and chronic conditions like kidney disease identified through routine bloodwork years before symptoms appear.",
+          "For Westbrook families, this translates into fewer emergency visits, lower lifetime care costs, and more healthy years with your companion. Our clinic documents every finding, so each visit builds on the last and treatment decisions are grounded in your pet's actual history rather than guesswork."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Online and phone appointment requests",
+          "Records transfer assistance for new clients",
+          "Full exam and care plan at the first visit",
+          "Automated reminders for vaccines and checkups"
+        ],
+        "eyebrow": "Getting Started",
+        "heading": "Scheduling and What to Expect at Your First Visit",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Booking with our veterinary clinic in Westbrook is straightforward. New clients can request an appointment through our contact page or by phone, and we'll gather your pet's history in advance so the first visit focuses on your animal, not paperwork. Bring prior medical records if you have them.",
+          "Your first appointment typically includes a full nose-to-tail examination, a review of vaccination status, and a conversation about nutrition, behavior, and any concerns you've noticed. From there, we build a preventive schedule that fits your pet's age and your household's routine, with reminders so nothing slips."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, ME",
+      "South Portland, ME",
+      "Westbrook, ME",
+      "Falmouth, ME"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Veterinary Clinic in Westbrook",
+    "firstH2": "Explore Veterinary Clinic In Westbrook",
+    "schemas": [
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app/service-areas/westbrook-me",
+        "name": "Veterinary Clinic in Westbrook",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Harbor & Pine Veterinary Clinic",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover veterinary clinic in westbrook with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call today.",
+        "serviceType": "veterinary clinic in westbrook"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you accept new clients from Westbrook, ME?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Harbor & Pine Veterinary Clinic welcomes new dogs and cats from Westbrook and surrounding communities. Request an appointment through our contact page and we'll help transfer your pet's prior records.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What should I do if my pet needs urgent care?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call the clinic right away. Our team triages urgent cases during business hours and will advise whether to come in immediately or monitor at home based on your pet's symptoms.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should my dog or cat have a wellness exam?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most healthy adult pets do well with an annual exam, while puppies, kittens, and seniors benefit from visits every six months to track growth, vaccination timing, and age-related changes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "At what age should I spay or neuter my pet?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Timing depends on species, breed, and size. Many dogs and cats are candidates around five to six months of age, and your veterinarian will recommend the best window during a pre-surgical consultation.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app",
+        "name": "Harbor & Pine Veterinary Clinic",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover veterinary clinic in westbrook with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call today."
+      }
+    ],
+    "metaTitle": "Harbor | Veterinary Clinic In Westbrook (Overview) |...",
+    "keywordDensity": 1.34,
+    "primaryKeyword": "veterinary clinic in westbrook",
+    "metaDescription": "Discover veterinary clinic in westbrook with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T19:59:47.076Z"
+}

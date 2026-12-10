@@ -1,0 +1,367 @@
+{
+  "id": "f7c76ff5-fc0b-4bd8-b41a-c6e4776155a0",
+  "title": "5 Signs You Need Veterinary Clinic",
+  "slug": "5-signs-you-need-veterinary-clinic",
+  "primaryKeyword": "5 signs you need veterinary clinic",
+  "categoryId": "8eb6043a-5a46-4695-8151-b1fb67ca209c",
+  "categoryName": "Dog",
+  "categorySlug": "dog",
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Need Veterinary Clinic Help?",
+      "buttonLink": "/contact",
+      "buttonText": "Request a Quote",
+      "description": "Harbor & Pine Veterinary Clinic provides transparent scope reviews, scheduling, and reliable execution for every client engagement.",
+      "openQuoteMode": "quote"
+    },
+    "faqs": [
+      {
+        "answer": "Difficulty breathing, collapse, pale gums, repeated unproductive vomiting, a swollen abdomen, suspected urinary blockage in cats, seizures, or major trauma all warrant immediate care. For anything less clear-cut, call your clinic and describe what you are seeing so the team can help you triage.",
+        "question": "How do I know if my pet's symptoms are an emergency?"
+      },
+      {
+        "answer": "A routine wellness exam usually takes 20 to 40 minutes, while sick visits with diagnostics can run an hour or more. For a detailed walkthrough of appointment timing, see our article on how long a veterinary clinic visit takes.",
+        "question": "How long does a typical veterinary clinic visit take?"
+      },
+      {
+        "answer": "For a single mild symptom, such as one skipped meal or one soft stool, monitoring for 24 to 48 hours is reasonable. If symptoms persist, multiply, or your pet seems painful or lethargic, call sooner. Cats refusing food should be seen within a day.",
+        "question": "Can I wait a day or two before calling about mild symptoms?"
+      },
+      {
+        "answer": "Adult pets generally do well with an annual wellness exam, while seniors over seven benefit from visits every six months with bloodwork. Puppies and kittens need a series of visits for vaccinations and early screenings during their first year.",
+        "question": "How often should a healthy dog or cat see a veterinarian?"
+      }
+    ],
+    "engine": "scai-native-v1",
+    "closing": {
+      "heading": "Trust the Pattern, Not Just One Symptom",
+      "paragraph": "The five signs in this article, from appetite shifts to breathing changes, are most meaningful when read together as a pattern rather than as isolated events. You know your pet's normal better than anyone, and that knowledge is a genuine diagnostic asset when shared with your veterinary team. If something on this list sounds familiar, browse more pet health guides on our blog or reach out through our contact page to schedule an exam at Harbor & Pine Veterinary Clinic. Early conversations lead to simpler treatments, and your pet will be glad you made the call."
+    },
+    "excerpt": "Learn the five clearest signals that your dog or cat needs a veterinary clinic visit, from appetite changes to dental trouble, before minor issues escalate.",
+    "overview": [
+      "Pets rarely announce illness in obvious ways. Dogs and cats instinctively mask discomfort, so the earliest indicators of trouble tend to be subtle shifts in behavior, appetite, or routine that attentive owners can learn to recognize.",
+      "This guide walks through five practical signals that warrant a call to a veterinary clinic, explains why each one matters, and helps you judge whether a situation can wait for a scheduled exam or needs same-day attention."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "bullets": [
+          "Appetite or thirst changes lasting more than 48 hours",
+          "Vomiting, diarrhea, or litter box changes",
+          "Bad breath, drooling, or trouble chewing",
+          "Lethargy, hiding, or reluctance to move",
+          "Breathing changes, coughing, or collapse"
+        ],
+        "callout": "One subtle symptom is a note in your journal. Three together are a phone call to your veterinarian.",
+        "heading": "1. Explore 5 Signs You Need Veterinary Clinic",
+        "paragraphs": [
+          "Knowing when to seek professional care is one of the most valuable skills a pet owner can develop. Animals compensate remarkably well, which means by the time a dog or cat looks visibly sick, an underlying problem has often been developing for days or weeks. Recognizing the five signs covered in this article gives you a framework for acting early, when treatment tends to be simpler, less invasive, and less expensive.",
+          "The signs below are drawn from the conditions veterinarians encounter most frequently in small-animal practice: digestive upset, dental disease, pain, chronic conditions like kidney or thyroid disorders, and acute emergencies. None of these signs should be interpreted in isolation. A single skipped meal is rarely alarming, but a skipped meal combined with lethargy and vomiting forms a pattern that justifies a prompt call to your clinic."
+        ]
+      },
+      {
+        "id": "section-2",
+        "bullets": [
+          "Track meals and water intake for two days before calling",
+          "Bring notes on any diet changes or new treats",
+          "Ask about senior screening bloodwork for pets over seven"
+        ],
+        "callout": "Cats should almost never go more than 24 to 48 hours without eating. This is a same-day concern, not a wait-and-see one.",
+        "heading": "2. Appetite, Thirst, with Weight Shifts",
+        "paragraphs": [
+          "Appetite is one of the most reliable windows into a pet's health. A dog that leaves half its dinner once is probably fine, but a cat that refuses food for more than a day is at genuine risk, because felines can develop hepatic lipidosis, a serious liver condition, after short periods of anorexia. Increased thirst works the same way in reverse: drinking noticeably more water can signal kidney disease, diabetes, or hormonal disorders that are far easier to manage when caught early.",
+          "Weight changes are the slow-motion version of the same signal. Unexplained weight loss despite normal eating may point to hyperthyroidism in cats or intestinal disease in dogs, while gradual weight gain can worsen arthritis and heart strain. Keeping your pet on a consistent diet and weighing them at annual wellness exams gives your veterinarian a baseline, making these trends visible before they become crises."
+        ]
+      },
+      {
+        "id": "section-3",
+        "bullets": [
+          "Photograph or save a sample of unusual stool or vomit",
+          "Note frequency, timing, and any food changes",
+          "Treat feline urinary straining as an immediate emergency"
+        ],
+        "callout": "Unproductive retching with a swollen abdomen in a large dog is an emergency. Go now, do not wait for morning.",
+        "heading": "3. Digestive Trouble, Vomiting, Litter Box Changes",
+        "paragraphs": [
+          "Occasional vomiting or a single soft stool happens to every pet, especially dogs that eat things they should not. The pattern matters more than the event. Repeated vomiting, diarrhea lasting more than a day, blood in either, or an attempt to vomit that produces nothing are all reasons to contact a clinic promptly. In cats, straining in the litter box or producing no urine at all is a genuine emergency, since urinary blockages can become fatal within a day.",
+          "Digestive signs also overlap with more dangerous conditions. Bloat in deep-chested dogs, foreign body obstructions from swallowed toys or socks, and pancreatitis can all begin looking like ordinary stomach upset. A clinic visit with in-house diagnostics, including bloodwork and imaging, can distinguish a mild gastritis from a surgical emergency in a matter of hours, which is often the difference between medication and major intervention."
+        ]
+      },
+      {
+        "id": "section-4",
+        "bullets": [
+          "Lift the lip monthly to check for red gums or brown tartar",
+          "Report any sudden change in chewing habits",
+          "Ask how dental radiographs are used during cleanings"
+        ],
+        "callout": "Bad breath is a symptom, not a personality trait. It is the most common early flag for dental disease.",
+        "heading": "4. Dental Disease, Bad Breath, Chewing Problems",
+        "paragraphs": [
+          "By age three, most dogs and cats show some degree of periodontal disease, yet dental problems are among the most underreported sources of chronic pain in pets. Owners often assume bad breath is normal, but a strong odor usually means bacterial infection below the gumline. Watch for drooling, dropping food, chewing on one side, pawing at the mouth, or a sudden preference for soft food over kibble.",
+          "Untreated dental disease does more than hurt. Bacteria from infected gums can seed the heart, kidneys, and liver, and a painful mouth changes how a pet eats, which cascades into weight loss and nutrition problems. Professional dental cleanings under anesthesia, with dental radiographs to assess the roots, address disease that no chew or water additive can reach. Your veterinarian can grade your pet's dental health during a routine exam and tell you whether a cleaning is due this year."
+        ]
+      },
+      {
+        "id": "section-5",
+        "bullets": [
+          "Learn your pet's normal resting respiratory rate while asleep",
+          "Note stiffness duration after rest or exercise",
+          "Treat open-mouth breathing in cats as an emergency"
+        ],
+        "callout": "Gum color is a quick vital sign. Pale, white, or blue gums mean go to a clinic immediately.",
+        "heading": "5. Lethargy, Pain Cues, Breathing Changes",
+        "paragraphs": [
+          "Lethargy is easy to dismiss as a lazy day, but a pet that is unusually quiet, hiding, reluctant to climb stairs, or uninterested in favorite activities for more than a day is communicating something. Cats are especially prone to hiding illness, so a social cat that retreats under the bed deserves attention. Pain in dogs often shows up as stiffness after rest, hesitation on jumps, panting at rest, or irritability when touched.",
+          "Breathing changes sit at the top of the urgency scale. Labored breathing, open-mouth breathing in a cat, a persistent cough, pale or blue-tinged gums, or collapse require immediate care, not a scheduled appointment. Counting resting respiratory rates at home, ideally when your pet is calm and asleep, gives your veterinarian objective data and helps flag heart or lung disease early in senior pets."
+        ]
+      }
+    ],
+    "deskLabel": "Dog",
+    "wordCount": 1059,
+    "articleType": "listicle",
+    "keyTakeaways": [
+      "Changes in eating, drinking, or weight that persist beyond a day or two deserve a professional exam.",
+      "Breathing changes, lethargy, or hiding behavior can indicate pain or systemic illness in both dogs and cats.",
+      "Bad breath, drooling, or difficulty chewing often points to dental disease, one of the most common conditions in adult pets.",
+      "When in doubt, calling a clinic costs nothing and helps you decide between monitoring at home and booking urgent care."
+    ],
+    "readTimeMinutes": 5,
+    "scaiArticleData": {
+      "h1": "5 Signs You Need Veterinary Clinic",
+      "cta": {
+        "text": "Harbor & Pine Veterinary Clinic provides transparent scope reviews, scheduling, and reliable execution for every client engagement.",
+        "title": "Need Veterinary Clinic Help?",
+        "buttonHref": "/contact",
+        "buttonText": "Request a Quote",
+        "quoteSubject": "5 Signs You Need Veterinary Clinic",
+        "openQuoteMode": "quote",
+        "secondaryHref": "/contact",
+        "secondaryText": "Contact Us"
+      },
+      "faqs": [
+        {
+          "answer": "Difficulty breathing, collapse, pale gums, repeated unproductive vomiting, a swollen abdomen, suspected urinary blockage in cats, seizures, or major trauma all warrant immediate care. For anything less clear-cut, call your clinic and describe what you are seeing so the team can help you triage.",
+          "question": "How do I know if my pet's symptoms are an emergency?"
+        },
+        {
+          "answer": "A routine wellness exam usually takes 20 to 40 minutes, while sick visits with diagnostics can run an hour or more. For a detailed walkthrough of appointment timing, see our article on how long a veterinary clinic visit takes.",
+          "question": "How long does a typical veterinary clinic visit take?"
+        },
+        {
+          "answer": "For a single mild symptom, such as one skipped meal or one soft stool, monitoring for 24 to 48 hours is reasonable. If symptoms persist, multiply, or your pet seems painful or lethargic, call sooner. Cats refusing food should be seen within a day.",
+          "question": "Can I wait a day or two before calling about mild symptoms?"
+        },
+        {
+          "answer": "Adult pets generally do well with an annual wellness exam, while seniors over seven benefit from visits every six months with bloodwork. Puppies and kittens need a series of visits for vaccinations and early screenings during their first year.",
+          "question": "How often should a healthy dog or cat see a veterinarian?"
+        }
+      ],
+      "closing": {
+        "heading": "Trust the Pattern, Not Just One Symptom",
+        "paragraph": "The five signs in this article, from appetite shifts to breathing changes, are most meaningful when read together as a pattern rather than as isolated events. You know your pet's normal better than anyone, and that knowledge is a genuine diagnostic asset when shared with your veterinary team. If something on this list sounds familiar, browse more pet health guides on our blog or reach out through our contact page to schedule an exam at Harbor & Pine Veterinary Clinic. Early conversations lead to simpler treatments, and your pet will be glad you made the call."
+      },
+      "overview": [
+        "Pets rarely announce illness in obvious ways. Dogs and cats instinctively mask discomfort, so the earliest indicators of trouble tend to be subtle shifts in behavior, appetite, or routine that attentive owners can learn to recognize.",
+        "This guide walks through five practical signals that warrant a call to a veterinary clinic, explains why each one matters, and helps you judge whether a situation can wait for a scheduled exam or needs same-day attention."
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "bullets": [
+            "Appetite or thirst changes lasting more than 48 hours",
+            "Vomiting, diarrhea, or litter box changes",
+            "Bad breath, drooling, or trouble chewing",
+            "Lethargy, hiding, or reluctance to move",
+            "Breathing changes, coughing, or collapse"
+          ],
+          "callout": "One subtle symptom is a note in your journal. Three together are a phone call to your veterinarian.",
+          "heading": "1. Explore 5 Signs You Need Veterinary Clinic",
+          "paragraphs": [
+            "Knowing when to seek professional care is one of the most valuable skills a pet owner can develop. Animals compensate remarkably well, which means by the time a dog or cat looks visibly sick, an underlying problem has often been developing for days or weeks. Recognizing the five signs covered in this article gives you a framework for acting early, when treatment tends to be simpler, less invasive, and less expensive.",
+            "The signs below are drawn from the conditions veterinarians encounter most frequently in small-animal practice: digestive upset, dental disease, pain, chronic conditions like kidney or thyroid disorders, and acute emergencies. None of these signs should be interpreted in isolation. A single skipped meal is rarely alarming, but a skipped meal combined with lethargy and vomiting forms a pattern that justifies a prompt call to your clinic."
+          ]
+        },
+        {
+          "id": "section-2",
+          "bullets": [
+            "Track meals and water intake for two days before calling",
+            "Bring notes on any diet changes or new treats",
+            "Ask about senior screening bloodwork for pets over seven"
+          ],
+          "callout": "Cats should almost never go more than 24 to 48 hours without eating. This is a same-day concern, not a wait-and-see one.",
+          "heading": "2. Appetite, Thirst, with Weight Shifts",
+          "paragraphs": [
+            "Appetite is one of the most reliable windows into a pet's health. A dog that leaves half its dinner once is probably fine, but a cat that refuses food for more than a day is at genuine risk, because felines can develop hepatic lipidosis, a serious liver condition, after short periods of anorexia. Increased thirst works the same way in reverse: drinking noticeably more water can signal kidney disease, diabetes, or hormonal disorders that are far easier to manage when caught early.",
+            "Weight changes are the slow-motion version of the same signal. Unexplained weight loss despite normal eating may point to hyperthyroidism in cats or intestinal disease in dogs, while gradual weight gain can worsen arthritis and heart strain. Keeping your pet on a consistent diet and weighing them at annual wellness exams gives your veterinarian a baseline, making these trends visible before they become crises."
+          ]
+        },
+        {
+          "id": "section-3",
+          "bullets": [
+            "Photograph or save a sample of unusual stool or vomit",
+            "Note frequency, timing, and any food changes",
+            "Treat feline urinary straining as an immediate emergency"
+          ],
+          "callout": "Unproductive retching with a swollen abdomen in a large dog is an emergency. Go now, do not wait for morning.",
+          "heading": "3. Digestive Trouble, Vomiting, Litter Box Changes",
+          "paragraphs": [
+            "Occasional vomiting or a single soft stool happens to every pet, especially dogs that eat things they should not. The pattern matters more than the event. Repeated vomiting, diarrhea lasting more than a day, blood in either, or an attempt to vomit that produces nothing are all reasons to contact a clinic promptly. In cats, straining in the litter box or producing no urine at all is a genuine emergency, since urinary blockages can become fatal within a day.",
+            "Digestive signs also overlap with more dangerous conditions. Bloat in deep-chested dogs, foreign body obstructions from swallowed toys or socks, and pancreatitis can all begin looking like ordinary stomach upset. A clinic visit with in-house diagnostics, including bloodwork and imaging, can distinguish a mild gastritis from a surgical emergency in a matter of hours, which is often the difference between medication and major intervention."
+          ]
+        },
+        {
+          "id": "section-4",
+          "bullets": [
+            "Lift the lip monthly to check for red gums or brown tartar",
+            "Report any sudden change in chewing habits",
+            "Ask how dental radiographs are used during cleanings"
+          ],
+          "callout": "Bad breath is a symptom, not a personality trait. It is the most common early flag for dental disease.",
+          "heading": "4. Dental Disease, Bad Breath, Chewing Problems",
+          "paragraphs": [
+            "By age three, most dogs and cats show some degree of periodontal disease, yet dental problems are among the most underreported sources of chronic pain in pets. Owners often assume bad breath is normal, but a strong odor usually means bacterial infection below the gumline. Watch for drooling, dropping food, chewing on one side, pawing at the mouth, or a sudden preference for soft food over kibble.",
+            "Untreated dental disease does more than hurt. Bacteria from infected gums can seed the heart, kidneys, and liver, and a painful mouth changes how a pet eats, which cascades into weight loss and nutrition problems. Professional dental cleanings under anesthesia, with dental radiographs to assess the roots, address disease that no chew or water additive can reach. Your veterinarian can grade your pet's dental health during a routine exam and tell you whether a cleaning is due this year."
+          ]
+        },
+        {
+          "id": "section-5",
+          "bullets": [
+            "Learn your pet's normal resting respiratory rate while asleep",
+            "Note stiffness duration after rest or exercise",
+            "Treat open-mouth breathing in cats as an emergency"
+          ],
+          "callout": "Gum color is a quick vital sign. Pale, white, or blue gums mean go to a clinic immediately.",
+          "heading": "5. Lethargy, Pain Cues, Breathing Changes",
+          "paragraphs": [
+            "Lethargy is easy to dismiss as a lazy day, but a pet that is unusually quiet, hiding, reluctant to climb stairs, or uninterested in favorite activities for more than a day is communicating something. Cats are especially prone to hiding illness, so a social cat that retreats under the bed deserves attention. Pain in dogs often shows up as stiffness after rest, hesitation on jumps, panting at rest, or irritability when touched.",
+            "Breathing changes sit at the top of the urgency scale. Labored breathing, open-mouth breathing in a cat, a persistent cough, pale or blue-tinged gums, or collapse require immediate care, not a scheduled appointment. Counting resting respiratory rates at home, ideally when your pet is calm and asleep, gives your veterinarian objective data and helps flag heart or lung disease early in senior pets."
+          ]
+        }
+      ],
+      "deskLabel": "Dog",
+      "articleType": "listicle",
+      "keyTakeaways": [
+        "Changes in eating, drinking, or weight that persist beyond a day or two deserve a professional exam.",
+        "Breathing changes, lethargy, or hiding behavior can indicate pain or systemic illness in both dogs and cats.",
+        "Bad breath, drooling, or difficulty chewing often points to dental disease, one of the most common conditions in adult pets.",
+        "When in doubt, calling a clinic costs nothing and helps you decide between monitoring at home and booking urgent care."
+      ],
+      "quickVerdict": {
+        "reason": "A five-minute phone call lets a veterinary team triage symptoms against your pet's history, which is faster and safer than guessing at home.",
+        "winner": "When in doubt, call the clinic"
+      },
+      "relatedLinks": [],
+      "categoryLabel": "Dog",
+      "comparisonTable": {
+        "columns": [
+          {
+            "name": "Monitor at Home",
+            "values": {
+              "Urgency Level": "Low",
+              "Typical Timeline": "Watch for 24 to 48 hours",
+              "What to Do First": "Log symptoms, keep routines consistent, call if signs persist"
+            }
+          },
+          {
+            "name": "Book an Exam",
+            "values": {
+              "Urgency Level": "Moderate",
+              "Typical Timeline": "Within a few days",
+              "What to Do First": "Call the clinic, describe symptoms, schedule a wellness or sick visit"
+            }
+          },
+          {
+            "name": "Urgent Care",
+            "values": {
+              "Urgency Level": "High",
+              "Typical Timeline": "Same day",
+              "What to Do First": "Call ahead, transport safely, bring medication records"
+            }
+          }
+        ],
+        "featureNames": [
+          "Urgency Level",
+          "Typical Timeline",
+          "What to Do First"
+        ]
+      },
+      "readTimeMinutes": 5,
+      "featuredImageAlt": "5 Signs You Need Veterinary Clinic editorial illustration",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+    },
+    "scaiArticleHtml": "<header class=\"scai-header\">\n  <nav aria-label=\"Breadcrumb\" class=\"scai-breadcrumb\">\n    <a href=\"/\">Home</a>\n    <span>/</span>\n    <a href=\"/blog\">Blog</a>\n  </nav>\n  <div data-component=\"scai-meta\" class=\"scai-meta-strip\">\n  <span class=\"scai-badge\">Dog</span>\n  <span class=\"scai-meta-sep\">·</span>\n  <span>By Dog</span>\n  <span class=\"scai-meta-sep\">·</span>\n  <span>5 min read</span>\n</div>\n  <h1 data-component=\"scai-h1\" class=\"scai-h1\">5 Signs You Need Veterinary Clinic</h1>\n</header>\n\n<figure data-component=\"scai-featured-image\" class=\"scai-featured-image\">\n  <img src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=\" alt=\"5 Signs You Need Veterinary Clinic editorial illustration\" loading=\"eager\" decoding=\"sync\" />\n</figure>\n\n<div data-component=\"scai-overview\" class=\"scai-overview\">\n  <p class=\"scai-paragraph scai-lead\">Pets rarely announce illness in obvious ways. Dogs and cats instinctively mask discomfort, so the earliest indicators of trouble tend to be subtle shifts in behavior, appetite, or routine that attentive owners can learn to recognize.</p>\n  <p class=\"scai-paragraph scai-lead\">This guide walks through five practical signals that warrant a call to a veterinary clinic, explains why each one matters, and helps you judge whether a situation can wait for a scheduled exam or needs same-day attention.</p>\n</div>\n\n<nav data-component=\"scai-toc\" aria-label=\"Table of Contents\" class=\"scai-toc\">\n  <h3 class=\"scai-toc-title\">Table of Contents</h3>\n  <ol class=\"scai-toc-list\">\n      <li class=\"scai-toc-item\"><a href=\"#section-1\" class=\"scai-toc-link\">1. 1. Explore 5 Signs You Need Veterinary Clinic</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-2\" class=\"scai-toc-link\">2. 2. Appetite, Thirst, with Weight Shifts</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-3\" class=\"scai-toc-link\">3. 3. Digestive Trouble, Vomiting, Litter Box Changes</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-4\" class=\"scai-toc-link\">4. 4. Dental Disease, Bad Breath, Chewing Problems</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-5\" class=\"scai-toc-link\">5. 5. Lethargy, Pain Cues, Breathing Changes</a></li>\n  </ol>\n</nav>\n\n<aside data-component=\"scai-key-takeaways\" class=\"scai-box scai-key-takeaways\">\n  <h3 class=\"scai-box-title\">Key Takeaways</h3>\n  <ul class=\"scai-list\">\n    <li>Changes in eating, drinking, or weight that persist beyond a day or two deserve a professional exam.</li>\n    <li>Breathing changes, lethargy, or hiding behavior can indicate pain or systemic illness in both dogs and cats.</li>\n    <li>Bad breath, drooling, or difficulty chewing often points to dental disease, one of the most common conditions in adult pets.</li>\n    <li>When in doubt, calling a clinic costs nothing and helps you decide between monitoring at home and booking urgent care.</li>\n  </ul>\n</aside>\n\n<div data-component=\"scai-comparison-table\" class=\"scai-table-wrap\">\n  <table class=\"scai-comparison-table\">\n    <thead><tr><th>Criteria</th><th>Monitor at Home</th><th>Book an Exam</th><th>Urgent Care</th></tr></thead>\n    <tbody><tr><td><strong>Urgency Level</strong></td><td>Low</td><td>Moderate</td><td>High</td></tr>\n<tr><td><strong>Typical Timeline</strong></td><td>Watch for 24 to 48 hours</td><td>Within a few days</td><td>Same day</td></tr>\n<tr><td><strong>What to Do First</strong></td><td>Log symptoms, keep routines consistent, call if signs persist</td><td>Call the clinic, describe symptoms, schedule a wellness or sick visit</td><td>Call ahead, transport safely, bring medication records</td></tr></tbody>\n  </table>\n</div>\n\n<section id=\"section-1\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">1. Explore 5 Signs You Need Veterinary Clinic</h2>\n  <p class=\"scai-paragraph\">Knowing when to seek professional care is one of the most valuable skills a pet owner can develop. Animals compensate remarkably well, which means by the time a dog or cat looks visibly sick, an underlying problem has often been developing for days or weeks. Recognizing the five signs covered in this article gives you a framework for acting early, when treatment tends to be simpler, less invasive, and less expensive.</p>\n  <p class=\"scai-paragraph\">The signs below are drawn from the conditions veterinarians encounter most frequently in small-animal practice: digestive upset, dental disease, pain, chronic conditions like kidney or thyroid disorders, and acute emergencies. None of these signs should be interpreted in isolation. A single skipped meal is rarely alarming, but a skipped meal combined with lethargy and vomiting forms a pattern that justifies a prompt call to your clinic.</p>\n  <ul class=\"scai-list\">\n    <li>Appetite or thirst changes lasting more than 48 hours</li>\n    <li>Vomiting, diarrhea, or litter box changes</li>\n    <li>Bad breath, drooling, or trouble chewing</li>\n    <li>Lethargy, hiding, or reluctance to move</li>\n    <li>Breathing changes, coughing, or collapse</li>\n  </ul>\n  <blockquote class=\"scai-callout\">One subtle symptom is a note in your journal. Three together are a phone call to your veterinarian.</blockquote>\n</section>\n\n<section id=\"section-2\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">2. Appetite, Thirst, with Weight Shifts</h2>\n  <p class=\"scai-paragraph\">Appetite is one of the most reliable windows into a pet&#39;s health. A dog that leaves half its dinner once is probably fine, but a cat that refuses food for more than a day is at genuine risk, because felines can develop hepatic lipidosis, a serious liver condition, after short periods of anorexia. Increased thirst works the same way in reverse: drinking noticeably more water can signal kidney disease, diabetes, or hormonal disorders that are far easier to manage when caught early.</p>\n  <p class=\"scai-paragraph\">Weight changes are the slow-motion version of the same signal. Unexplained weight loss despite normal eating may point to hyperthyroidism in cats or intestinal disease in dogs, while gradual weight gain can worsen arthritis and heart strain. Keeping your pet on a consistent diet and weighing them at annual wellness exams gives your veterinarian a baseline, making these trends visible before they become crises.</p>\n  <ul class=\"scai-list\">\n    <li>Track meals and water intake for two days before calling</li>\n    <li>Bring notes on any diet changes or new treats</li>\n    <li>Ask about senior screening bloodwork for pets over seven</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Cats should almost never go more than 24 to 48 hours without eating. This is a same-day concern, not a wait-and-see one.</blockquote>\n</section>\n\n<section id=\"section-3\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">3. Digestive Trouble, Vomiting, Litter Box Changes</h2>\n  <p class=\"scai-paragraph\">Occasional vomiting or a single soft stool happens to every pet, especially dogs that eat things they should not. The pattern matters more than the event. Repeated vomiting, diarrhea lasting more than a day, blood in either, or an attempt to vomit that produces nothing are all reasons to contact a clinic promptly. In cats, straining in the litter box or producing no urine at all is a genuine emergency, since urinary blockages can become fatal within a day.</p>\n  <p class=\"scai-paragraph\">Digestive signs also overlap with more dangerous conditions. Bloat in deep-chested dogs, foreign body obstructions from swallowed toys or socks, and pancreatitis can all begin looking like ordinary stomach upset. A clinic visit with in-house diagnostics, including bloodwork and imaging, can distinguish a mild gastritis from a surgical emergency in a matter of hours, which is often the difference between medication and major intervention.</p>\n  <ul class=\"scai-list\">\n    <li>Photograph or save a sample of unusual stool or vomit</li>\n    <li>Note frequency, timing, and any food changes</li>\n    <li>Treat feline urinary straining as an immediate emergency</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Unproductive retching with a swollen abdomen in a large dog is an emergency. Go now, do not wait for morning.</blockquote>\n</section>\n\n<section id=\"section-4\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">4. Dental Disease, Bad Breath, Chewing Problems</h2>\n  <p class=\"scai-paragraph\">By age three, most dogs and cats show some degree of periodontal disease, yet dental problems are among the most underreported sources of chronic pain in pets. Owners often assume bad breath is normal, but a strong odor usually means bacterial infection below the gumline. Watch for drooling, dropping food, chewing on one side, pawing at the mouth, or a sudden preference for soft food over kibble.</p>\n  <p class=\"scai-paragraph\">Untreated dental disease does more than hurt. Bacteria from infected gums can seed the heart, kidneys, and liver, and a painful mouth changes how a pet eats, which cascades into weight loss and nutrition problems. Professional dental cleanings under anesthesia, with dental radiographs to assess the roots, address disease that no chew or water additive can reach. Your veterinarian can grade your pet&#39;s dental health during a routine exam and tell you whether a cleaning is due this year.</p>\n  <ul class=\"scai-list\">\n    <li>Lift the lip monthly to check for red gums or brown tartar</li>\n    <li>Report any sudden change in chewing habits</li>\n    <li>Ask how dental radiographs are used during cleanings</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Bad breath is a symptom, not a personality trait. It is the most common early flag for dental disease.</blockquote>\n</section>\n\n<section id=\"section-5\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">5. Lethargy, Pain Cues, Breathing Changes</h2>\n  <p class=\"scai-paragraph\">Lethargy is easy to dismiss as a lazy day, but a pet that is unusually quiet, hiding, reluctant to climb stairs, or uninterested in favorite activities for more than a day is communicating something. Cats are especially prone to hiding illness, so a social cat that retreats under the bed deserves attention. Pain in dogs often shows up as stiffness after rest, hesitation on jumps, panting at rest, or irritability when touched.</p>\n  <p class=\"scai-paragraph\">Breathing changes sit at the top of the urgency scale. Labored breathing, open-mouth breathing in a cat, a persistent cough, pale or blue-tinged gums, or collapse require immediate care, not a scheduled appointment. Counting resting respiratory rates at home, ideally when your pet is calm and asleep, gives your veterinarian objective data and helps flag heart or lung disease early in senior pets.</p>\n  <ul class=\"scai-list\">\n    <li>Learn your pet&#39;s normal resting respiratory rate while asleep</li>\n    <li>Note stiffness duration after rest or exercise</li>\n    <li>Treat open-mouth breathing in cats as an emergency</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Gum color is a quick vital sign. Pale, white, or blue gums mean go to a clinic immediately.</blockquote>\n</section>\n\n<aside data-component=\"scai-verdict-box\" class=\"scai-box scai-verdict-box\">\n  <h3 class=\"scai-box-title\">Key Recommendation</h3>\n  <p class=\"scai-paragraph\"><strong>Recommended Focus:</strong> When in doubt, call the clinic</p>\n  <p class=\"scai-paragraph\">A five-minute phone call lets a veterinary team triage symptoms against your pet&#39;s history, which is faster and safer than guessing at home.</p>\n</aside>\n\n<div data-component=\"scai-cta-box\" class=\"scai-cta-box\">\n  <div class=\"scai-cta-copy\">\n    <h3 data-component=\"scai-cta-title\" class=\"scai-cta-title\">Need Veterinary Clinic Help?</h3>\n    <p class=\"scai-cta-text\">Harbor &amp; Pine Veterinary Clinic provides transparent scope reviews, scheduling, and reliable execution for every client engagement.</p>\n  </div>\n  <div class=\"scai-cta-actions\">\n    <button type=\"button\" data-open-quote=\"5 Signs You Need Veterinary Clinic\" data-quote-mode=\"quote\" class=\"scai-cta-btn\">Request a Quote</button>\n    <a href=\"/contact\" class=\"scai-cta-btn-secondary\">Contact Us</a>\n  </div>\n</div>\n\n<section data-component=\"scai-faq\" class=\"scai-faq\">\n  <h2 class=\"scai-faq-title\">Frequently Asked Questions</h2>\n  <div class=\"scai-faq-list\">\n    <details class=\"scai-faq-item\" open>\n      <summary class=\"scai-faq-question\">How do I know if my pet&#39;s symptoms are an emergency?</summary>\n      <p class=\"scai-faq-answer\">Difficulty breathing, collapse, pale gums, repeated unproductive vomiting, a swollen abdomen, suspected urinary blockage in cats, seizures, or major trauma all warrant immediate care. For anything less clear-cut, call your clinic and describe what you are seeing so the team can help you triage.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">How long does a typical veterinary clinic visit take?</summary>\n      <p class=\"scai-faq-answer\">A routine wellness exam usually takes 20 to 40 minutes, while sick visits with diagnostics can run an hour or more. For a detailed walkthrough of appointment timing, see our article on how long a veterinary clinic visit takes.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">Can I wait a day or two before calling about mild symptoms?</summary>\n      <p class=\"scai-faq-answer\">For a single mild symptom, such as one skipped meal or one soft stool, monitoring for 24 to 48 hours is reasonable. If symptoms persist, multiply, or your pet seems painful or lethargic, call sooner. Cats refusing food should be seen within a day.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">How often should a healthy dog or cat see a veterinarian?</summary>\n      <p class=\"scai-faq-answer\">Adult pets generally do well with an annual wellness exam, while seniors over seven benefit from visits every six months with bloodwork. Puppies and kittens need a series of visits for vaccinations and early screenings during their first year.</p>\n    </details>\n  </div>\n</section>\n\n<section data-component=\"scai-closing\" class=\"scai-closing\">\n  <h2 class=\"scai-h2\">Trust the Pattern, Not Just One Symptom</h2>\n  <p class=\"scai-paragraph\">The five signs in this article, from appetite shifts to breathing changes, are most meaningful when read together as a pattern rather than as isolated events. You know your pet&#39;s normal better than anyone, and that knowledge is a genuine diagnostic asset when shared with your veterinary team. If something on this list sounds familiar, browse more pet health guides on our blog or reach out through our contact page to schedule an exam at Harbor &amp; Pine Veterinary Clinic. Early conversations lead to simpler treatments, and your pet will be glad you made the call.</p>\n</section>",
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "5 Signs You Need Veterinary Clinic",
+    "firstH2": "1. Explore 5 Signs You Need Veterinary Clinic",
+    "schemas": [
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app/blog/5-signs-you-need-veterinary-clinic",
+        "name": "5 Signs You Need Veterinary Clinic",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Harbor & Pine Veterinary Clinic",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover 5 signs you need veterinary clinic with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now.",
+        "serviceType": "5 signs you need veterinary clinic"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do I know if my pet's symptoms are an emergency?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Difficulty breathing, collapse, pale gums, repeated unproductive vomiting, a swollen abdomen, suspected urinary blockage in cats, seizures, or major trauma all warrant immediate care. For anything less clear-cut, call your clinic and describe what you are seeing so the team can help you triage.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a typical veterinary clinic visit take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A routine wellness exam usually takes 20 to 40 minutes, while sick visits with diagnostics can run an hour or more. For a detailed walkthrough of appointment timing, see our article on how long a veterinary clinic visit takes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I wait a day or two before calling about mild symptoms?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "For a single mild symptom, such as one skipped meal or one soft stool, monitoring for 24 to 48 hours is reasonable. If symptoms persist, multiply, or your pet seems painful or lethargic, call sooner. Cats refusing food should be seen within a day.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should a healthy dog or cat see a veterinarian?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Adult pets generally do well with an annual wellness exam, while seniors over seven benefit from visits every six months with bloodwork. Puppies and kittens need a series of visits for vaccinations and early screenings during their first year.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app",
+        "name": "Harbor & Pine Veterinary Clinic",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover 5 signs you need veterinary clinic with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "5 Signs You Need Veterinary Clinic by Harbor - Hub",
+    "keywordDensity": 1.23,
+    "primaryKeyword": "5 signs you need veterinary clinic",
+    "metaDescription": "Discover 5 signs you need veterinary clinic with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T19:59:59.133Z"
+}

@@ -1,0 +1,277 @@
+{
+  "id": "b2f6ea6f-d074-4916-b53e-6665424516a9",
+  "title": "Portland, ME",
+  "slug": "portland-me",
+  "primaryKeyword": "veterinary clinic in portland",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Give Your Pet the Care They Deserve",
+      "buttonLink": "/contact?service=Veterinary%20Clinic%20in%20Portland",
+      "buttonText": "Book an Appointment",
+      "description": "Schedule a wellness exam, dental cleaning, or urgent visit with Harbor & Pine Veterinary Clinic today. Portland's dogs and cats deserve dependable, compassionate care close to home."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Harbor & Pine Veterinary Clinic provides complete small-animal care for dogs and cats of all ages, from kitten and puppy visits through senior wellness and urgent care.",
+        "question": "Do you see both dogs and cats at your Portland clinic?"
+      },
+      {
+        "answer": "We reserve same-day slots for urgent cases such as vomiting, limping, wounds, or sudden illness. Call us first thing in the morning and we will fit your pet in as quickly as possible.",
+        "question": "How soon can I get an urgent appointment in Portland?"
+      },
+      {
+        "answer": "Absolutely. In addition to Portland, ME, we welcome pets from South Portland and surrounding neighborhoods. See our service areas page for full coverage details.",
+        "question": "Do you serve South Portland and nearby areas?"
+      },
+      {
+        "answer": "Most dogs and cats are ready between five and six months of age, though timing varies by breed and size. We discuss the ideal window during your pet's wellness exam.",
+        "question": "At what age should my pet be spayed or neutered?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Veterinary%20Clinic%20in%20Portland",
+      "ctaText": "Book an Appointment",
+      "headline": "Veterinary Clinic in Portland",
+      "subheadline": "Compassionate small-animal care for Portland's dogs and cats, from wellness exams to urgent visits. Harbor & Pine Veterinary Clinic keeps local pets healthy at every life stage."
+    },
+    "slots": {
+      "internal_links": "/service-areas, /contact, /service-areas/south-portland-me"
+    },
+    "excerpt": "Compassionate small-animal care for Portland's dogs and cats, from wellness exams to urgent visits. Harbor & Pine Veterinary Clinic keeps local pets healthy at ",
+    "process": {
+      "steps": [
+        {
+          "title": "Book an Appointment",
+          "stepNumber": 1,
+          "description": "Call or use our contact form to schedule a wellness exam, dental cleaning, surgery consult, or urgent visit. Same-day sick slots are held daily."
+        },
+        {
+          "title": "Comprehensive Exam & Diagnostics",
+          "stepNumber": 2,
+          "description": "Your pet receives a nose-to-tail exam, and any needed lab work or imaging is performed on-site, usually with results the same day."
+        },
+        {
+          "title": "Personalized Treatment Plan",
+          "stepNumber": 3,
+          "description": "We explain findings in plain language, outline options and costs, and send you home with written instructions and a follow-up schedule."
+        }
+      ],
+      "headline": "Booking Care at Our Portland Clinic Is Simple"
+    },
+    "features": [
+      {
+        "title": "Same-Day Urgent Care",
+        "description": "Reserved daily slots mean sick or injured pets in Portland are seen fast, without a trip to a distant emergency hospital whenever possible."
+      },
+      {
+        "title": "In-House Diagnostics",
+        "description": "Digital X-ray and on-site laboratory bloodwork deliver same-day answers, so treatment starts when it matters most."
+      },
+      {
+        "title": "Fear-Friendly Handling",
+        "description": "Calm exam rooms, feline-only waiting protocols, and patient, low-stress handling keep anxious dogs and cats comfortable."
+      }
+    ],
+    "overview": [
+      "Harbor & Pine Veterinary Clinic serves Portland, ME with full-service small-animal medicine for dogs and cats. Our veterinary clinic in Portland combines preventive wellness exams, vaccinations, dental cleanings, and surgical care with modern diagnostics, so pet owners get answers quickly and treatment plans that fit real life.",
+      "Portland pet families face familiar challenges: busy schedules, seasonal parasite pressure along the coast, and the sudden need for urgent care when a pet is injured or ill. Our clinic is structured around those realities, with same-day sick visit slots, in-house lab work, and clear communication at every step.",
+      "Outcomes matter. Clients of our veterinary clinic in Portland see measurable results: caught-early dental disease, up-to-date vaccination records, successful spay and neuter recoveries, and faster diagnoses when symptoms appear. Every visit ends with a documented plan you can follow at home."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "stats": [
+          {
+            "label": "Portland-area households with a dog or cat",
+            "value": "1 in 3"
+          },
+          {
+            "label": "Recommended annual exams for senior pets",
+            "value": "2x"
+          }
+        ],
+        "bullets": [
+          "Annual wellness exams catch issues before they become emergencies",
+          "Coastal Maine parasite pressure makes year-round prevention essential",
+          "Senior pets benefit from twice-yearly exams and bloodwork"
+        ],
+        "eyebrow": "Local Care Baseline",
+        "heading": "Why Portland Pet Owners Need a Trusted Veterinary Clinic",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "With roughly one household in three sharing life with a dog or cat, demand for a dependable veterinary clinic in Portland keeps rising. Many pets go years between comprehensive exams, allowing dental disease, obesity, and chronic conditions to progress silently before owners notice symptoms.",
+          "Our baseline approach starts with data: a full physical exam, weight and body condition scoring, dental grading, and a review of vaccination and parasite prevention history. From there we build a preventive schedule tailored to your pet's age, breed, and lifestyle in Portland's urban and coastal environment."
+        ]
+      },
+      {
+        "id": "services",
+        "table": {
+          "rows": [
+            [
+              "Wellness exam",
+              "30 minutes",
+              "Annual and senior checkups"
+            ],
+            [
+              "Dental cleaning",
+              "Half-day procedure",
+              "Dogs and cats with tartar or bad breath"
+            ],
+            [
+              "Spay / neuter",
+              "Half-day surgery",
+              "Puppies and kittens 5-6 months and up"
+            ],
+            [
+              "Urgent care",
+              "Same-day slot",
+              "Vomiting, limping, wounds, sudden illness"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Visit",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Wellness exams and vaccination plans for every life stage",
+          "Dental cleanings with anesthetic monitoring and dental charting",
+          "Spay and neuter surgery with structured pain management",
+          "In-house lab and imaging for same-day answers"
+        ],
+        "eyebrow": "Scope of Care",
+        "heading": "Complete Small-Animal Services Under One Roof",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our veterinary clinic in Portland covers the full spectrum of small-animal care: wellness exams, core and lifestyle vaccinations, professional dental cleanings with safe anesthesia monitoring, spay and neuter surgery, and same-day urgent care for injuries and sudden illness.",
+          "In-house diagnostics, including digital imaging and laboratory bloodwork, mean most answers arrive the same day. That speed matters when a cat stops eating or a dog limps after a run on the Eastern Prom, because early treatment consistently produces better outcomes and lower long-term costs."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Post-visit follow-up window",
+            "value": "48 hrs"
+          },
+          {
+            "label": "Most in-house lab results",
+            "value": "Same day"
+          }
+        ],
+        "bullets": [
+          "48-hour post-surgical and post-urgent follow-up calls",
+          "Written home-care plans after every visit",
+          "Digital records accessible for referrals and boarding"
+        ],
+        "eyebrow": "Measurable Results",
+        "heading": "What Better Veterinary Care Looks Like in Numbers",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Preventive medicine pays off in concrete ways. Pets on a consistent exam and vaccination schedule at our veterinary clinic in Portland show earlier detection of dental disease, better weight management, and fewer emergency visits over their lifetime.",
+          "We track recovery after every surgical case and follow up within 48 hours of urgent visits. Owners leave each appointment with written discharge instructions, a medication plan when needed, and a clear date for the next check-in, so nothing falls through the cracks."
+        ]
+      },
+      {
+        "id": "decide",
+        "bullets": [
+          "Confirm in-house lab and imaging capabilities",
+          "Ask about urgent and same-day appointment policies",
+          "Check anesthesia monitoring and pain management protocols",
+          "Verify coverage if you live near city lines"
+        ],
+        "eyebrow": "Choosing Well",
+        "heading": "How to Choose the Right Veterinary Clinic in Portland",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not every veterinary clinic in Portland offers the same depth of service. When comparing options, ask about in-house diagnostics, urgent care availability, anesthesia monitoring protocols, and how the team communicates after procedures. These details separate adequate care from excellent care.",
+          "Harbor & Pine Veterinary Clinic also serves neighboring communities, including South Portland, ME, so families moving between the two cities keep one continuous medical record. Browse our full service areas or contact us to confirm coverage for your neighborhood."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, ME",
+      "South Portland, ME",
+      "Westbrook, ME",
+      "Falmouth, ME"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Veterinary Clinic in Portland",
+    "firstH2": "Explore Veterinary Clinic In Portland",
+    "schemas": [
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app/service-areas/portland-me",
+        "name": "Veterinary Clinic in Portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Harbor & Pine Veterinary Clinic",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover veterinary clinic in portland with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now.",
+        "serviceType": "veterinary clinic in portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you see both dogs and cats at your Portland clinic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Harbor & Pine Veterinary Clinic provides complete small-animal care for dogs and cats of all ages, from kitten and puppy visits through senior wellness and urgent care.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How soon can I get an urgent appointment in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We reserve same-day slots for urgent cases such as vomiting, limping, wounds, or sudden illness. Call us first thing in the morning and we will fit your pet in as quickly as possible.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve South Portland and nearby areas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. In addition to Portland, ME, we welcome pets from South Portland and surrounding neighborhoods. See our service areas page for full coverage details.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "At what age should my pet be spayed or neutered?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most dogs and cats are ready between five and six months of age, though timing varies by breed and size. We discuss the ideal window during your pet's wellness exam.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app",
+        "name": "Harbor & Pine Veterinary Clinic",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover veterinary clinic in portland with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Veterinary Clinic In Portland by Harbor - Overview |...",
+    "keywordDensity": 2.89,
+    "primaryKeyword": "veterinary clinic in portland",
+    "metaDescription": "Discover veterinary clinic in portland with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T19:59:57.748Z"
+}

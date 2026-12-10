@@ -1,0 +1,289 @@
+{
+  "id": "8d512a30-5eae-4413-97cf-31e58693fcd6",
+  "title": "South Portland, ME",
+  "slug": "south-portland-me",
+  "primaryKeyword": "veterinary clinic in south portland",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book an Appointment for Your South Portland Pet",
+      "buttonLink": "/contact?service=Veterinary%20Clinic%20in%20South%20Portland",
+      "buttonText": "Book an Appointment",
+      "description": "Give your dog or cat the care they deserve. Schedule a wellness exam, dental cleaning, or urgent visit with Harbor & Pine Veterinary Clinic today."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Harbor & Pine Veterinary Clinic provides complete small-animal care for dogs and cats, including wellness exams, vaccinations, dental cleanings, surgery, diagnostics, and urgent care.",
+        "question": "Do you see both dogs and cats at your South Portland clinic?"
+      },
+      {
+        "answer": "We reserve same-day urgent care slots for established patients. Call us as early in the day as possible and our team will work to see your pet promptly.",
+        "question": "Can I get a same-day appointment for an urgent issue?"
+      },
+      {
+        "answer": "We recommend annual exams for healthy adult pets and twice-yearly visits for puppies, kittens, and seniors. Pets with chronic conditions may need more frequent monitoring.",
+        "question": "How often should my pet have a wellness exam?"
+      },
+      {
+        "answer": "Yes. Spay and neuter procedures are performed at our clinic with modern anesthesia monitoring, structured pain management, and detailed at-home recovery instructions.",
+        "question": "Do you perform spay and neuter surgery on site?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Veterinary%20Clinic%20in%20South%20Portland",
+      "ctaText": "Book an Appointment",
+      "headline": "Veterinary Clinic in South Portland",
+      "subheadline": "Compassionate care for South Portland dogs and cats, from wellness exams to urgent visits. Local families trust Harbor & Pine for every stage of their pet's life."
+    },
+    "slots": {
+      "internal_links": "Explore all locations on our /service-areas page, schedule a visit via /contact, or see nearby coverage in /service-areas/westbrook-me."
+    },
+    "excerpt": "Compassionate care for South Portland dogs and cats, from wellness exams to urgent visits. Local families trust Harbor & Pine for every stage of their pet's lif",
+    "process": {
+      "steps": [
+        {
+          "title": "Request an Appointment",
+          "stepNumber": 1,
+          "description": "Call our clinic or reach out through the contact page. We will match your pet with the right visit type, from wellness exams to urgent same-day care."
+        },
+        {
+          "title": "Visit and Exam",
+          "stepNumber": 2,
+          "description": "Meet your veterinarian for a thorough exam. We discuss findings, answer questions, and provide a clear written care plan with transparent costs."
+        },
+        {
+          "title": "Ongoing Preventive Care",
+          "stepNumber": 3,
+          "description": "Leave with scheduled vaccine reminders, dental rechecks, and follow-up support so your pet's health stays on track between visits."
+        }
+      ],
+      "headline": "How to Book Care at Our South Portland Clinic"
+    },
+    "features": [
+      {
+        "title": "Preventive-First Wellness Exams",
+        "description": "Nose-to-tail exams with individualized vaccine and parasite prevention plans keep South Portland dogs and cats healthier year-round."
+      },
+      {
+        "title": "In-House Diagnostics",
+        "description": "Digital X-rays, bloodwork, and urinalysis on site mean faster answers during sick visits and urgent care appointments."
+      },
+      {
+        "title": "Complete Surgical and Dental Care",
+        "description": "Spay and neuter surgery and professional dental cleanings performed with careful anesthesia monitoring and pain management."
+      }
+    ],
+    "overview": [
+      "Finding a veterinary clinic in south portland that combines modern medicine with genuine warmth can feel overwhelming. Harbor & Pine Veterinary Clinic serves South Portland, ME with complete small-animal care for dogs and cats, including wellness exams, vaccinations, dental cleanings, spay and neuter surgery, diagnostics, and urgent care. Our team focuses on preventive medicine that catches problems early, when treatment is simpler and outcomes are better.",
+      "South Portland pet owners juggle busy schedules, so we make veterinary visits straightforward: flexible appointment slots, clear treatment plans, and transparent pricing before any procedure begins. Whether your puppy needs a vaccine series, your senior cat needs bloodwork, or your dog needs an urgent same-day exam, our clinic is equipped to deliver answers quickly and comfortably.",
+      "Every visit at our veterinary clinic in south portland is grounded in measurable health outcomes. We track vaccination status, dental health grades, and diagnostic baselines for each patient, so progress is documented visit over visit. The result is a lifetime care partner for your pet, not just a clinic you visit when something goes wrong."
+    ],
+    "sections": [
+      {
+        "id": "local-context",
+        "stats": [
+          {
+            "label": "Average drive time for most South Portland clients",
+            "value": "15 min"
+          },
+          {
+            "label": "Recommended wellness exam cadence for adult pets",
+            "value": "Annual"
+          }
+        ],
+        "bullets": [
+          "Seasonal tick and flea prevention guidance tailored to southern Maine",
+          "Vaccination records accepted by local boarding and daycare facilities",
+          "Same-day urgent slots reserved for established patients",
+          "Walking-distance convenience for Mill Creek and Knightville area residents"
+        ],
+        "eyebrow": "Local Pet Care",
+        "heading": "Why South Portland Pets Need a Neighborhood Veterinary Clinic",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "South Portland's mix of coastal walks, city parks, and dense neighborhoods means dogs and cats here face a familiar set of health risks: tick exposure in warmer months, seasonal allergies, and dental disease that develops quietly over years. A nearby veterinary clinic in south portland makes it easier to stay ahead of these issues with routine exams rather than reactive emergency trips.",
+          "Harbor & Pine Veterinary Clinic was built for this community. Our team understands the local parasite calendar, the vaccination requirements most area boarding and grooming facilities expect, and the pace of life that makes same-day urgent care valuable. Proximity matters in veterinary medicine; when your clinic is minutes away, small concerns get checked before they become serious."
+        ]
+      },
+      {
+        "id": "services-scope",
+        "table": {
+          "rows": [
+            [
+              "Wellness Exam",
+              "All dogs and cats",
+              "Every 6-12 months"
+            ],
+            [
+              "Vaccinations",
+              "Puppies, kittens, adults",
+              "Per protocol schedule"
+            ],
+            [
+              "Dental Cleaning",
+              "Pets 3+ years",
+              "Annually or as advised"
+            ],
+            [
+              "Urgent Care Visit",
+              "Sudden illness or injury",
+              "Same-day, as needed"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Best For",
+            "Typical Frequency"
+          ]
+        },
+        "bullets": [
+          "Wellness exams with individualized preventive care plans",
+          "Core and lifestyle vaccinations for dogs and cats",
+          "Dental cleanings with anesthesia monitoring and oral charting",
+          "Spay and neuter surgery plus in-house diagnostics and urgent care"
+        ],
+        "eyebrow": "Scope of Care",
+        "heading": "Complete Services at Our Veterinary Clinic in South Portland",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our veterinary clinic in south portland covers the full spectrum of small-animal care under one roof. Wellness exams establish baselines and catch early changes, while our vaccination programs follow current AAHA-aligned protocols for puppies, kittens, adults, and seniors. Dental cleanings are performed with anesthesia monitoring and full oral charting, because periodontal disease is the most common condition we diagnose in adult dogs and cats.",
+          "For deeper answers, our in-house diagnostics include digital radiography, bloodwork, and urinalysis, often returning results the same day. Surgical services cover routine spay and neuter procedures with modern anesthesia monitoring and structured pain management. When urgent concerns arise, our team reserves capacity for same-day evaluations so South Portland pets are not left waiting."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "stats": [
+          {
+            "label": "Results for most in-house lab work",
+            "value": "Same day"
+          },
+          {
+            "label": "Typical turnaround from call to first exam",
+            "value": "1 visit"
+          }
+        ],
+        "bullets": [
+          "Online and phone appointment requests",
+          "Clear pre-visit instructions for fasting and medications",
+          "Same-day results for most in-house diagnostics",
+          "Automated reminders for vaccines and follow-up care"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "Scheduling and Visiting Our South Portland Clinic",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Booking with a veterinary clinic in south portland should not add stress to your week. New clients can request appointments through our contact page or by phone, and our team matches each pet with the right visit type: a standard wellness exam, a sick visit, a dental consultation, or a surgical drop-off. We confirm expected costs and prep instructions before you arrive.",
+          "On visit day, check-in is quick, exam rooms are feline-friendly to reduce stress, and your veterinarian walks you through findings in plain language. Diagnostic results are explained the same day whenever possible, and every patient leaves with a written care plan. Follow-up reminders for vaccines, dental rechecks, and medication refills keep care on schedule without you having to track it."
+        ]
+      },
+      {
+        "id": "choosing",
+        "stats": [
+          {
+            "label": "Exams, surgery, dental, and diagnostics in one location",
+            "value": "1 roof"
+          },
+          {
+            "label": "Treatment plans delivered in writing",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "In-house diagnostics reduce referral delays",
+          "Consistent veterinary team across all visits",
+          "Transparent treatment estimates before procedures",
+          "Urgent care capacity reserved for patient needs"
+        ],
+        "eyebrow": "Decision Guide",
+        "heading": "What Sets Harbor & Pine Apart for South Portland Pet Owners",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Choosing a veterinary clinic in south portland comes down to trust, access, and medical depth. Harbor & Pine Veterinary Clinic pairs experienced small-animal veterinarians with modern diagnostic equipment, so most questions are answered in-house rather than through referrals. Our team takes time to explain options and costs, empowering you to make confident decisions for your dog or cat.",
+          "We also believe continuity matters. Seeing the same veterinary team across wellness visits, dental cleanings, and any urgent events means subtle changes in weight, behavior, or lab values are noticed early. That long-term relationship is what turns routine care into genuinely preventive medicine, and it is the standard we hold for every South Portland patient."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, ME",
+      "South Portland, ME",
+      "Westbrook, ME",
+      "Falmouth, ME"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Veterinary Clinic in South Portland",
+    "firstH2": "Explore Veterinary Clinic In South Portland",
+    "schemas": [
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app/service-areas/south-portland-me",
+        "name": "Veterinary Clinic in South Portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Harbor & Pine Veterinary Clinic",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover veterinary clinic in south portland with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now.",
+        "serviceType": "veterinary clinic in south portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you see both dogs and cats at your South Portland clinic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Harbor & Pine Veterinary Clinic provides complete small-animal care for dogs and cats, including wellness exams, vaccinations, dental cleanings, surgery, diagnostics, and urgent care.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I get a same-day appointment for an urgent issue?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We reserve same-day urgent care slots for established patients. Call us as early in the day as possible and our team will work to see your pet promptly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should my pet have a wellness exam?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We recommend annual exams for healthy adult pets and twice-yearly visits for puppies, kittens, and seniors. Pets with chronic conditions may need more frequent monitoring.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you perform spay and neuter surgery on site?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Spay and neuter procedures are performed at our clinic with modern anesthesia monitoring, structured pain management, and detailed at-home recovery instructions.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app",
+        "name": "Harbor & Pine Veterinary Clinic",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover veterinary clinic in south portland with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Veterinary Clinic In South Portland by Harbor - HQ |...",
+    "keywordDensity": 3.02,
+    "primaryKeyword": "veterinary clinic in south portland",
+    "metaDescription": "Discover veterinary clinic in south portland with Harbor & Pine Veterinary Clinic. Offering verified quality and support in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T19:59:55.866Z"
+}

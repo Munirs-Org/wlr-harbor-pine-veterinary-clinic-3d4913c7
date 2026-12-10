@@ -1,0 +1,281 @@
+{
+  "id": "8000c12a-9ea2-409c-9f3a-64e5e8808d7d",
+  "title": "Falmouth, ME",
+  "slug": "falmouth-me",
+  "primaryKeyword": "veterinary clinic in falmouth",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book an Appointment for Your Falmouth Pet",
+      "buttonLink": "/contact?service=Veterinary%20Clinic%20in%20Falmouth",
+      "buttonText": "Book an Appointment",
+      "description": "From annual wellness exams to urgent care, Harbor & Pine Veterinary Clinic is ready for your dog or cat. Schedule your Falmouth visit today."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Harbor & Pine Veterinary Clinic serves dogs and cats in Falmouth and surrounding communities, offering wellness exams, vaccinations, dental cleanings, surgery, diagnostics, and urgent care.",
+        "question": "Do you serve pets in Falmouth, ME?"
+      },
+      {
+        "answer": "We hold daily urgent care slots for concerns like wounds, toxin exposure, and sudden illness. Call us first so our team can triage your pet and confirm the earliest arrival time.",
+        "question": "How soon can my pet be seen for an urgent issue?"
+      },
+      {
+        "answer": "A nose-to-tail physical, weight and dental assessment, parasite screening, and review of your pet's vaccine schedule, followed by a written plan tailored to your dog or cat.",
+        "question": "What is included in a wellness exam?"
+      },
+      {
+        "answer": "Yes. Spay and neuter procedures include pre-op bloodwork, monitored anesthesia, pain management, and a discharge review with clear at-home care instructions.",
+        "question": "Do you perform spay and neuter surgery locally?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Veterinary%20Clinic%20in%20Falmouth",
+      "ctaText": "Book an Appointment",
+      "headline": "Veterinary Clinic in Falmouth",
+      "subheadline": "Harbor & Pine Veterinary Clinic brings trusted small-animal care to Falmouth, ME, from wellness exams to urgent visits. Your dog or cat gets modern medicine and a gentle touch, close to home."
+    },
+    "slots": {
+      "phoneCta": "Book an Appointment",
+      "serviceAreaLabel": "Falmouth, ME",
+      "internalLinkContact": "/contact",
+      "internalLinkPortland": "/service-areas/portland-me",
+      "internalLinkServiceAreas": "/service-areas"
+    },
+    "excerpt": "Harbor & Pine Veterinary Clinic brings trusted small-animal care to Falmouth, ME, from wellness exams to urgent visits. Your dog or cat gets modern medicine and",
+    "process": {
+      "steps": [
+        {
+          "title": "Book Your Visit",
+          "stepNumber": 1,
+          "description": "Call or use our contact page to schedule a wellness exam, dental cleaning, or urgent triage slot for your dog or cat."
+        },
+        {
+          "title": "Comprehensive Exam and Plan",
+          "stepNumber": 2,
+          "description": "We review history, perform a full physical, and outline recommended vaccines, dental care, or diagnostics in writing."
+        },
+        {
+          "title": "Ongoing Local Care",
+          "stepNumber": 3,
+          "description": "Follow-ups, surgical rechecks, and annual boosters happen close to home, with records maintained by the same Falmouth-adjacent team."
+        }
+      ],
+      "headline": "Getting Your Falmouth Pet Started"
+    },
+    "features": [
+      {
+        "title": "Complete Wellness and Preventive Care",
+        "description": "Wellness exams, tailored vaccination plans, and parasite screening keep Falmouth dogs and cats healthy across every life stage."
+      },
+      {
+        "title": "Anesthesia and Dentistry Under One Roof",
+        "description": "Dental cleanings and spay or neuter surgery are performed with monitored anesthesia, pre-op bloodwork, and careful pain management."
+      },
+      {
+        "title": "Diagnostics and Urgent Care On Site",
+        "description": "Digital X-ray, in-house bloodwork, and daily urgent care slots mean faster answers and treatment for Falmouth pets."
+      }
+    ],
+    "overview": [
+      "Harbor & Pine Veterinary Clinic serves Falmouth, ME with comprehensive care for dogs and cats, including wellness exams, vaccinations, dental cleanings, spay and neuter surgery, in-house diagnostics, and urgent care. Our team pairs advanced equipment with low-stress handling, so pets stay comfortable while we stay thorough.",
+      "Falmouth pet owners often juggle long drives to Portland for routine needs, which can delay care and complicate follow-ups. A nearby veterinary clinic in Falmouth shortens that gap. Same-week appointments, digital results, and clear treatment plans help families act quickly and keep preventive care on schedule.",
+      "The outcomes are measurable: earlier disease detection through annual wellness exams, stronger protection from core and lifestyle vaccines, cleaner mouths after professional dental cleanings, and faster answers during urgent visits. Every plan is documented and shared, giving owners a reliable baseline for lifelong pet health."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "bullets": [
+          "Reduced travel time for routine exams and urgent visits",
+          "Faster rechecks after spay and neuter surgery",
+          "Local tick-borne disease awareness for dogs and outdoor cats",
+          "Consistent records kept under one local team"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Falmouth Pets Need a Nearby Veterinary Clinic in Falmouth",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Falmouth pet owners historically traveled toward Portland for routine wellness exams, vaccines, and dental work. Travel friction turns a 15-minute appointment into an afternoon, and that friction shows up in missed boosters and postponed dental cleanings, especially for senior pets who benefit most from consistent monitoring.",
+          "A dedicated veterinary clinic in Falmouth removes that barrier. Local access means same-day sick visits during open hours, easier post-surgical rechecks, and a care team that knows the community, from lakeside trails to busy Route 1 corridors where pets encounter ticks and traffic risks."
+        ]
+      },
+      {
+        "id": "services",
+        "stats": [
+          {
+            "label": "Urgent care slots available",
+            "value": "Same-day"
+          },
+          {
+            "label": "Digital X-ray and lab diagnostics",
+            "value": "In-house"
+          },
+          {
+            "label": "Wellness to surgery coverage",
+            "value": "Full-spectrum"
+          }
+        ],
+        "bullets": [
+          "Annual and semi-annual wellness exams",
+          "Core and lifestyle vaccination schedules",
+          "Full-mouth dental cleanings under monitored anesthesia",
+          "Same-day urgent care slots reserved each day"
+        ],
+        "eyebrow": "Scope of Care",
+        "heading": "What Our Falmouth Clinic Covers for Dogs and Cats",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Our Falmouth service area covers the full preventive and surgical spectrum: nose-to-tail wellness exams, core vaccinations with lifestyle-based additions, ultrasonic dental cleanings with polishing, and spay and neuter procedures with modern anesthesia monitoring and pain control.",
+          "Diagnostics are handled in-house, including digital radiographs, bloodwork, and urinalysis, so results guide same-visit decisions. Urgent care slots are held daily for wounds, toxin exposure, digestive upset, and sudden mobility issues, ensuring Falmouth families are never left wondering where to go."
+        ]
+      },
+      {
+        "id": "process",
+        "table": {
+          "rows": [
+            [
+              "Wellness exam",
+              "30 minutes",
+              "Full physical, vaccines, parasite screening"
+            ],
+            [
+              "Dental cleaning",
+              "Half day",
+              "Anesthetized cleaning, polishing, charting"
+            ],
+            [
+              "Spay / neuter",
+              "Half day",
+              "Pre-op bloodwork, surgery, discharge review"
+            ],
+            [
+              "Urgent care",
+              "Triage-based",
+              "Diagnostics, stabilization, treatment plan"
+            ]
+          ],
+          "headers": [
+            "Visit Type",
+            "Typical Length",
+            "What Happens"
+          ]
+        },
+        "eyebrow": "Visit Flow",
+        "heading": "How Scheduling and Visits Work in Falmouth",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "New patients start with a comprehensive intake exam and history review, which establishes a health baseline and flags breed-specific risks. Preventive items like vaccines, dental assessments, and parasite screening are bundled into fewer trips, respecting your calendar.",
+          "Every visit ends with a written summary and next-step reminders, whether that is a spay or neuter date, a dental cleaning quote, or a recheck window. For urgent visits, our team triages by phone first, so your pet's condition is prioritized before you arrive."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Exam frequency recommended for adults",
+            "value": "Annual+"
+          },
+          {
+            "label": "Exams advised for senior pets",
+            "value": "Twice-yearly"
+          }
+        ],
+        "bullets": [
+          "Earlier detection of dental and systemic disease",
+          "On-schedule vaccine protection year over year",
+          "Documented baselines that speed urgent decision-making",
+          "Gentle handling that lowers visit stress for pets"
+        ],
+        "eyebrow": "Pet Outcomes",
+        "heading": "The Difference Preventive Focus Makes",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Regular wellness exams catch problems while they are small: dental disease before it threatens organs, lumps before they spread, and weight drift before it shortens lifespan. Vaccination schedules maintained on time prevent diseases that are far costlier and riskier to treat.",
+          "Falmouth pets served locally also benefit from continuity, one team tracking trends across years. That history turns vague concerns into data-backed decisions, and it means urgent visits start with context rather than a chart review from scratch."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, ME",
+      "South Portland, ME",
+      "Westbrook, ME",
+      "Falmouth, ME"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Veterinary Clinic in Falmouth",
+    "firstH2": "Explore Veterinary Clinic In Falmouth",
+    "schemas": [
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app/service-areas/falmouth-me",
+        "name": "Veterinary Clinic in Falmouth",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Harbor & Pine Veterinary Clinic",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover veterinary clinic in falmouth with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now.",
+        "serviceType": "veterinary clinic in falmouth"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you serve pets in Falmouth, ME?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Harbor & Pine Veterinary Clinic serves dogs and cats in Falmouth and surrounding communities, offering wellness exams, vaccinations, dental cleanings, surgery, diagnostics, and urgent care.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How soon can my pet be seen for an urgent issue?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We hold daily urgent care slots for concerns like wounds, toxin exposure, and sudden illness. Call us first so our team can triage your pet and confirm the earliest arrival time.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included in a wellness exam?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A nose-to-tail physical, weight and dental assessment, parasite screening, and review of your pet's vaccine schedule, followed by a written plan tailored to your dog or cat.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you perform spay and neuter surgery locally?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Spay and neuter procedures include pre-op bloodwork, monitored anesthesia, pain management, and a discharge review with clear at-home care instructions.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-harbor-pine-veterinary-clinic-3d4913c7.vercel.app",
+        "name": "Harbor & Pine Veterinary Clinic",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover veterinary clinic in falmouth with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Veterinary Clinic In Falmouth by Harbor - Overview |...",
+    "keywordDensity": 1.51,
+    "primaryKeyword": "veterinary clinic in falmouth",
+    "metaDescription": "Discover veterinary clinic in falmouth with Harbor & Pine Veterinary Clinic. Delivering dependable quality and verified care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T20:00:04.222Z"
+}

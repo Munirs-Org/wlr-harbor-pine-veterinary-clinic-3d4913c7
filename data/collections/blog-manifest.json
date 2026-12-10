@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-10T20:00:52.651Z",
+  "posts": [
+    {
+      "id": "35bb9d1e-5fe4-4388-a940-4ebb861e8745",
+      "title": "How to Choose Veterinary Clinic Services",
+      "slug": "how-to-choose-veterinary-clinic-services",
+      "url": "/blog/how-to-choose-veterinary-clinic-services",
+      "categorySlug": "dog",
+      "categoryName": "Dog",
+      "tags": [],
+      "excerpt": "Learning how to choose veterinary clinic services helps pet owners compare care quality, pricing transparency, and urgency handling before committing.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:59.133Z"
+    },
+    {
+      "id": "e5f2be26-b896-4c14-890d-65defa3cd224",
+      "title": "Veterinary Clinic Cost Breakdown",
+      "slug": "veterinary-clinic-cost-breakdown",
+      "url": "/blog/veterinary-clinic-cost-breakdown",
+      "categorySlug": "spay",
+      "categoryName": "Spay",
+      "tags": [],
+      "excerpt": "A clear veterinary clinic cost breakdown shows what you actually pay for exams, vaccines, dental work, and surgery at a small-animal practice.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:48.656Z"
+    },
+    {
+      "id": "eb368372-7345-4ade-88c8-e450fe984b10",
+      "title": "Veterinary Clinic vs Standard Veterinary",
+      "slug": "veterinary-clinic-vs-standard-veterinary",
+      "url": "/blog/veterinary-clinic-vs-standard-veterinary",
+      "categorySlug": "pet-dental-health",
+      "categoryName": "Pet Dental Health",
+      "tags": [],
+      "excerpt": "A full-service veterinary clinic offers broader diagnostics, dental care, and continuity than a standard veterinary office visit.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:48.314Z"
+    },
+    {
+      "id": "442e9038-f5d8-43f6-8b32-b2fc6da5583e",
+      "title": "How to Prepare for Veterinary Clinic Visits?",
+      "slug": "how-to-prepare-for-veterinary-clinic",
+      "url": "/blog/how-to-prepare-for-veterinary-clinic",
+      "categorySlug": "understanding",
+      "categoryName": "Understanding",
+      "tags": [],
+      "excerpt": "Preparing your pet for a veterinary clinic visit reduces stress, speeds up diagnosis, and helps your care team deliver accurate, thorough treatment.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:54.499Z"
+    },
+    {
+      "id": "f7c76ff5-fc0b-4bd8-b41a-c6e4776155a0",
+      "title": "5 Signs You Need Veterinary Clinic",
+      "slug": "5-signs-you-need-veterinary-clinic",
+      "url": "/blog/5-signs-you-need-veterinary-clinic",
+      "categorySlug": "dog",
+      "categoryName": "Dog",
+      "tags": [],
+      "excerpt": "Learn the five clearest signals that your dog or cat needs a veterinary clinic visit, from appetite changes to dental trouble, before minor issues escalate.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:59.133Z"
+    },
+    {
+      "id": "f976e22f-4724-4673-9028-df0a9551461b",
+      "title": "How Long Does Veterinary Clinic Take?",
+      "slug": "how-long-does-veterinary-clinic-take",
+      "url": "/blog/how-long-does-veterinary-clinic-take",
+      "categorySlug": "understanding",
+      "categoryName": "Understanding",
+      "tags": [],
+      "excerpt": "A typical veterinary clinic visit takes 20 to 45 minutes, though appointment type, diagnostics, and walk-in volume can shift that window considerably.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T19:59:55.128Z"
+    },
+    {
+      "id": "918a081d-725e-46ee-86c9-fcce915ff350",
+      "title": "7 Maintenance Mistakes in Veterinary Clinic",
+      "slug": "7-maintenance-mistakes-in-veterinary-clinic",
+      "url": "/blog/7-maintenance-mistakes-in-veterinary-clinic",
+      "categorySlug": "pet-dental-health",
+      "categoryName": "Pet Dental Health",
+      "tags": [],
+      "excerpt": "Avoiding 7 maintenance mistakes in veterinary clinic settings protects equipment, patient safety, and the quality of care your pet receives.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T20:00:00.422Z"
+    },
+    {
+      "id": "c17db1cf-5737-4508-a48b-64dc54fdab07",
+      "title": "What Affects Veterinary Clinic Pricing?",
+      "slug": "what-affects-veterinary-clinic-pricing",
+      "url": "/blog/what-affects-veterinary-clinic-pricing",
+      "categorySlug": "spay",
+      "categoryName": "Spay",
+      "tags": [],
+      "excerpt": "Understanding what affects veterinary clinic pricing helps pet owners budget for care and compare clinics with confidence and clarity.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T20:00:17.733Z"
+    },
+    {
+      "id": "02a48027-e795-4e69-a439-aeb361db8451",
+      "title": "How to Maintain Veterinary Clinic Results",
+      "slug": "how-to-maintain-veterinary-clinic-results",
+      "url": "/blog/how-to-maintain-veterinary-clinic-results",
+      "categorySlug": "dog",
+      "categoryName": "Dog",
+      "tags": [],
+      "excerpt": "How to Maintain Veterinary Clinic Results examines the essential standards, practical workflows, and decision criteria behind how to maintain veterinary.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T20:00:52.365Z"
+    },
+    {
+      "id": "7ba8d376-6b96-41fc-a17b-a1d3d390203c",
+      "title": "Veterinary Clinic Planning in Portland",
+      "slug": "veterinary-clinic-planning-in-portland",
+      "url": "/blog/veterinary-clinic-planning-in-portland",
+      "categorySlug": "pet-dental-health",
+      "categoryName": "Pet Dental Health",
+      "tags": [],
+      "excerpt": "Thoughtful veterinary clinic planning in Portland helps pet owners build preventive care routines that keep dogs and cats healthy year round.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-10T20:00:18.731Z"
+    }
+  ]
+}
